@@ -1,0 +1,30 @@
+aid: grid904
+name: Grid904
+description: 'Grid904 is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/grid904/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-05'
+modified: '2026-12-05'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://api.grid904.com/
+- type: Documentation
+  url: https://api.grid904.com/docs
+x-submission-notes: Source-linked research/public-data APIs (financial, regulatory, compute, gov snapshots
+  + change tracking) -- refines/tracks changes; OpenAPI, x402
+x-submission-probe: 'root 200 3540b ->api.grid904.com/ | fake 404 138b ->api.grid904.com/zzz-not-a-real-path-9137
+  | oas 200 891375b ->api.grid904.com/openapi.json | llms 200 65405b ->api.grid904.com/llms.txt | docs
+  200 20016b ->api.grid904.com/docs '
