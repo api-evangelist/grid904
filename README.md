@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Grid904 provides a data infrastructure platform delivering financial, regulatory, compute, and government datasets through APIs. It offers structured intelligence, research bundles, and on-demand pricing, enabling developers and agents to access and pay for precise data. The service includes MCP, x402 standards, and supports autonomous economy applications with robust data quality and compliance.
+Grid904 provides a data infrastructure layer for the autonomous economy. It offers source‑linked, provenance‑tracked datasets and bundles across SEC filings, federal contracts, energy, grid, banking, AI compute and more. Customers can access precise data via API calls priced per use in USDC, with support for MCP and x402 standards, enabling agents to build compliant, data‑driven workflows.
 
-**Areas:** Company · Data · Infrastructure · Financial · API
+**Areas:** Company · Data · Infrastructure · Finance · Financial Data · APIs · Datasets
 
 ## Grid904 on APIs.io
 
 Everything profiled for Grid904 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/grid904/](https://apis.io/providers/grid904/)** — or go straight to one of the APIs or properties below.
 
-### APIs (20)
+### APIs (47)
 
 - [Grid904 AI Models API](https://apis.io/apis/grid904/grid904-ai-models-api/) — The ai-models API from Grid904, for ai-models.
 - [Grid904 Banking API](https://apis.io/apis/grid904/grid904-banking-api/) — The banking API from Grid904, for banking.
@@ -94,6 +94,33 @@ Everything profiled for Grid904 is published on APIs.io rather than in this repo
 - [Grid904 Semiconductors API](https://apis.io/apis/grid904/grid904-semiconductors-api/) — The semiconductors API from Grid904, for semiconductors.
 - [Grid904 Supplychain Research API](https://apis.io/apis/grid904/grid904-supplychain-research-api/) — The supplychain-research API from Grid904, for supplychain-research.
 - [Grid904 Weather API](https://apis.io/apis/grid904/grid904-weather-api/) — The weather API from Grid904, for weather.
+- [Grid904 Company Reference API](https://apis.io/apis/grid904/grid904-company-reference-api/) — The company-reference API from Grid904, for company-reference.
+- [Grid904 Compute API](https://apis.io/apis/grid904/grid904-compute-api/) — The compute API from Grid904, for compute.
+- [Grid904 Consumer Complaints API](https://apis.io/apis/grid904/grid904-consumer-complaints-api/) — The consumer-complaints API from Grid904, for consumer-complaints.
+- [Grid904 Crypto API](https://apis.io/apis/grid904/grid904-crypto-api/) — The crypto API from Grid904, for crypto.
+- [Grid904 Cyber API](https://apis.io/apis/grid904/grid904-cyber-api/) — The cyber API from Grid904, for cyber.
+- [Grid904 Derivatives API](https://apis.io/apis/grid904/grid904-derivatives-api/) — The derivatives API from Grid904, for derivatives.
+- [Grid904 Disasters API](https://apis.io/apis/grid904/grid904-disasters-api/) — The disasters API from Grid904, for disasters.
+- [Grid904 Employment API](https://apis.io/apis/grid904/grid904-employment-api/) — The employment API from Grid904, for employment.
+- [Grid904 Energy API](https://apis.io/apis/grid904/grid904-energy-api/) — The energy API from Grid904, for energy.
+- [Grid904 Equities API](https://apis.io/apis/grid904/grid904-equities-api/) — The equities API from Grid904, for equities.
+- [Grid904 Equity Markets API](https://apis.io/apis/grid904/grid904-equity-markets-api/) — The equity-markets API from Grid904, for equity-markets.
+- [Grid904 Funds API](https://apis.io/apis/grid904/grid904-funds-api/) — The funds API from Grid904, for funds.
+- [Grid904 Government API](https://apis.io/apis/grid904/grid904-government-api/) — The government API from Grid904, for government.
+- [Grid904 Government & Infrastructure API](https://apis.io/apis/grid904/grid904-government-infrastructure-api/) — The Government & Infrastructure API from Grid904, for government & infrastructure.
+- [Grid904 Government Research API](https://apis.io/apis/grid904/grid904-government-research-api/) — The government-research API from Grid904, for government-research.
+- [Grid904 Healthcare API](https://apis.io/apis/grid904/grid904-healthcare-api/) — The healthcare API from Grid904, for healthcare.
+- [Grid904 Law API](https://apis.io/apis/grid904/grid904-law-api/) — The law API from Grid904, for law.
+- [Grid904 Macro Finance API](https://apis.io/apis/grid904/grid904-macro-finance-api/) — The macro-finance API from Grid904, for macro-finance.
+- [Grid904 Markets API](https://apis.io/apis/grid904/grid904-markets-api/) — The markets API from Grid904, for markets.
+- [Grid904 Predictions API](https://apis.io/apis/grid904/grid904-predictions-api/) — The predictions API from Grid904, for predictions.
+- [Grid904 Regulation API](https://apis.io/apis/grid904/grid904-regulation-api/) — The regulation API from Grid904, for regulation.
+- [Grid904 Risk API](https://apis.io/apis/grid904/grid904-risk-api/) — The risk API from Grid904, for risk.
+- [Grid904 Sanctions API](https://apis.io/apis/grid904/grid904-sanctions-api/) — The sanctions API from Grid904, for sanctions.
+- [Grid904 Sectors API](https://apis.io/apis/grid904/grid904-sectors-api/) — The sectors API from Grid904, for sectors.
+- [Grid904 Sports API](https://apis.io/apis/grid904/grid904-sports-api/) — The sports API from Grid904, for sports.
+- [Grid904 Web Analytics API](https://apis.io/apis/grid904/grid904-web-analytics-api/) — The web-analytics API from Grid904, for web-analytics.
+- [Grid904 Web API](https://apis.io/apis/grid904/grid904-web-api/) — The web API from Grid904, for web.
 
 ### Published properties
 
@@ -124,28 +151,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://api.grid904.com/)
 - [Documentation](https://api.grid904.com/docs)
 - [API reference](https://api.grid904.com/openapi.json)
+- [Support](https://api.grid904.com/support)
+- [Changelog](https://api.grid904.com/sdk/releases/0.1.0/SHA256SUMS)
+- [Security](https://api.grid904.com/security)
+- [Terms of service](https://api.grid904.com/terms)
+- [Privacy policy](https://api.grid904.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 33.7** — thin · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 40.1** — developing · rubric 0.30.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 52.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 26.2 |
-| Access clarity | 0.0 |
+| Discoverability | 91.1 |
+| Contract quality | 54.9 |
+| Contract governance | 22.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 29.2** — agent-ready
+**Agent readiness 30.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | derived (partial credit) |
@@ -153,9 +185,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
@@ -169,7 +201,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/grid904/](https://apis.io/providers/grid904/).
 
