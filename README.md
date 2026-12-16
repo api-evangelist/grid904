@@ -72,7 +72,7 @@ Grid904 provides a data infrastructure layer for the autonomous economy. It offe
 
 Everything profiled for Grid904 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/grid904/](https://apis.io/providers/grid904/)** — or go straight to one of the APIs or properties below.
 
-### APIs (47)
+### APIs (52)
 
 - [Grid904 AI Models API](https://apis.io/apis/grid904/grid904-ai-models-api/) — The ai-models API from Grid904, for ai-models.
 - [Grid904 Banking API](https://apis.io/apis/grid904/grid904-banking-api/) — The banking API from Grid904, for banking.
@@ -121,6 +121,11 @@ Everything profiled for Grid904 is published on APIs.io rather than in this repo
 - [Grid904 Sports API](https://apis.io/apis/grid904/grid904-sports-api/) — The sports API from Grid904, for sports.
 - [Grid904 Web Analytics API](https://apis.io/apis/grid904/grid904-web-analytics-api/) — The web-analytics API from Grid904, for web-analytics.
 - [Grid904 Web API](https://apis.io/apis/grid904/grid904-web-api/) — The web API from Grid904, for web.
+- [Grid904 AI API](https://apis.io/apis/grid904/grid904-ai-api/) — The ai API from Grid904, for ai.
+- [Grid904 Banking & credit API](https://apis.io/apis/grid904/grid904-banking-credit-api/) — The Banking & credit API from Grid904, for banking & credit.
+- [Grid904 Feeds API](https://apis.io/apis/grid904/grid904-feeds-api/) — The feeds API from Grid904, for feeds.
+- [Grid904 Macroeconomics API](https://apis.io/apis/grid904/grid904-macroeconomics-api/) — The Macroeconomics API from Grid904, for macroeconomics.
+- [Grid904 Market analytics API](https://apis.io/apis/grid904/grid904-market-analytics-api/) — The Market analytics API from Grid904, for market analytics.
 
 ### Published properties
 
@@ -159,36 +164,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.1** — developing · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 26.7** — thin · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
-| Discoverability | 91.1 |
-| Contract quality | 54.9 |
+| Discoverability | 64.3 |
+| Contract quality | 56.0 |
 | Contract governance | 22.0 |
-| Operational transparency | 23.8 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 17.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 0.0 |
 
-**Agent readiness 30.0** — agent-ready
+**Agent readiness 25.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
-| Agent Card | conformant |
-| Dry Run Mode | — |
+| Agent Card | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -200,8 +205,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/grid904/](https://apis.io/providers/grid904/).
 
